@@ -3,7 +3,7 @@
 ## It will also use sqlite3 which is inbuilt into python3
 
 
-if it throws errors, its not broken, I designed it to do that it should still be work, you can make manual changes to the data base by oping it with a sqlite database reader, I recommend db browser for sqlite
+if it throws errors, its not broken, I designed it to do that it should still be work, you can make manual changes to the data base by opening it with a sqlite database reader, I recommend db browser for sqlite
 
 
 
